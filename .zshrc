@@ -107,6 +107,8 @@ source $ZSH/oh-my-zsh.sh
 # here are a list of alias that I use throughout my system
 alias mv="mv -iv"
 alias rm="rm -iv"
+alias gognn="cd /Users/abhirupgupta/Desktop/research/multi_modal_text_classification_with_gnn/experiments/GNN_LLM"
+# the location that has been mentioned above is subject to change and is specific to the current system setup
 
 # >>> conda initialize >>>
 # !! Contents within this block are managed by 'conda init' !!
