@@ -18,5 +18,5 @@ set shiftwidth=4
 set expandtab
 set nobackup
 set noswapfile
-set nowrap
+" set nowrap
 set background = "dark"
