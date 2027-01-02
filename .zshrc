@@ -127,3 +127,18 @@ unset __conda_setup
 
 
 [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
+
+# adding support for sioyek pdf reader on macos
+sioyek() {
+  local bin="/Applications/sioyek.app/Contents/MacOS/sioyek"
+  if [ -x "$bin" ]; then
+    if [ "$#" -gt 0 ]; then
+      nohup "$bin" "$@" >/dev/null 2>&1 &
+    else
+      nohup "$bin" >/dev/null 2>&1 &
+    fi
+    disown
+  else
+    open -a sioyek "$@"
+  fi
+}
